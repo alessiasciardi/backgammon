@@ -1,0 +1,47 @@
+body {
+  font-family: sans-serif;
+  background: #f5f5f5;
+  text-align: center;
+}
+
+#game {
+  max-width: 500px;
+  margin: auto;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 4px;
+  background: #8b5a2b;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.point {
+  height: 120px;
+  background: #d2b48c;
+  position: relative;
+  cursor: pointer;
+}
+
+.checker {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.white {
+  background: white;
+}
+
+.black {
+  background: black;
+}
+
+#controls {
+  margin-top: 15px;
+}
